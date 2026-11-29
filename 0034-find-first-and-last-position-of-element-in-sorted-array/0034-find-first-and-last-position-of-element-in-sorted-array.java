@@ -3,7 +3,7 @@ class Solution {
         int left = findleft(nums, target);
         int right = findright(nums, target);
 
-        return new int[] {left,right};
+        return new int[] {left,right}; 
     }
     private int findleft(int[] nums, int target){
         int idx = -1, low = 0, high = nums.length - 1;
@@ -12,7 +12,7 @@ class Solution {
             int mid = low + (high - low) / 2;
             if(target == nums[mid]){
                 idx = mid;
-                high = mid - 1;
+                high = mid - 1; // look in the left sub array
             }
             else if(nums[mid] < target){
                 low = mid + 1;
@@ -30,7 +30,7 @@ class Solution {
             int mid = low + (high - low) / 2;
             if(target == nums[mid]){
                 idx = mid;
-                low = mid + 1;
+                low = mid + 1;// look in the right sub array
             }
             else if(nums[mid] < target){
                 low = mid + 1;
