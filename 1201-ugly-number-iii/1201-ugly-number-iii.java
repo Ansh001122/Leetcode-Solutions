@@ -15,7 +15,7 @@ class Solution {
     }
 
      private long count(long x, long a, long b, long c) {
-        return (x/a + x/b + x/c) - (x/ab + x/bc + x/ac) + (x / abc);
+        return (x/a + x/b + x/c) - (x/ab + x/bc + x/ac) + (x / abc); // |a U b U c| -> Inclusion - Exclusion principle
     }
     public int nthUglyNumber(int n, int a, int b, int c) {
         ab = lcm(a, b);
