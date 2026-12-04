@@ -5,7 +5,7 @@ class Solution {
             if (set.contains(num)) {
                 return true;
             }
-            set.add(num);
+            set.add(num);// if we had add it before checking the contains then it would have collided with one and another so first check then add them. 
         }
         return false;
     }
