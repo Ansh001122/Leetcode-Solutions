@@ -1,6 +1,6 @@
 class Solution {
     public int minimumAverageDifference(int[] nums) {
-        /*int n = nums.length;
+        /*int n = nums.length;//1st way
         long totalSum = 0L;
         for (int num : nums) {
             totalSum += num;
@@ -20,8 +20,9 @@ class Solution {
                 bestIndex = i;
             }
         }
-        return bestIndex;*/
+        return bestIndex;
 
+        //2nd way.
         long total = 0L;
         long left = 0L;
         long min = Long.MAX_VALUE;
@@ -43,6 +44,35 @@ class Solution {
                 ans = i;
             }
         }
-        return ans;
+        return ans;*/
+
+        //written by copying c++
+        int n = nums.length;
+        long sum = 0L;
+        for (int num : nums) {
+            sum += num;
+        }
+        long LS = 0;
+        long RS = 0;
+        long res = Long.MAX_VALUE;
+        int idx = -1;
+
+        for(int i = 0;i<n;i++){
+            LS += nums[i];
+            RS = sum - LS;
+
+            int n1 = i+1;
+            int n2 = n-n1;//whole = n and n1 is left so whole - left gives right.
+
+            long leftavg = LS/n1;
+            long rightavg = (i == n - 1) ? 0 : RS/n2;
+            long diff = Math.abs(leftavg - rightavg);
+
+            if(res > diff){
+                res = diff;//if my current res is bigger than the diff so we change the current res by diff and update the idx.
+                idx = i;
+            }
+        }
+        return idx;
     }
 }
