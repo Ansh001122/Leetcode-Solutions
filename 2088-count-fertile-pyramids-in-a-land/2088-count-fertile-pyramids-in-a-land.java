@@ -1,9 +1,8 @@
 class Solution {
     public int countPyramids(int[][] grid) {
-        int m = grid.length;
+        /*int m = grid.length;
         int n = grid[0].length;
         int total = 0;
-
         // 1. Upright pyramids: apex at (r, c), expanding downward
         int[][] up = new int[m][n];
         for (int c = 0; c < n; c++) {
@@ -22,7 +21,6 @@ class Solution {
                 }
             }
         }
-
         // 2. Inverse pyramids: apex at (r, c), expanding upward
         int[][] down = new int[m][n];
         for (int c = 0; c < n; c++) {
@@ -41,7 +39,39 @@ class Solution {
                 }
             }
         }
+        return total;*/
 
-        return total;
+
+        int m = grid.length;
+        int n = grid[0].length;
+        int answer = 0;
+        // pass = 0: upright pyramids (moving upward from bottom row m - 1 to 0)
+        // pass = 1: inverse pyramids (moving downward from top row 0 to m - 1)
+        for (int pass = 0; pass < 2; pass++) {
+            int[] prev = new int[n];
+
+            for (int step = 0; step < m; step++) {
+                int i = (pass == 0) ? (m - 1 - step) : step;
+                int[] curr = new int[n];
+                for (int j = 0; j < n; j++) {
+                    // Barren land cannot anchor a fertile pyramid
+                    if (grid[i][j] == 0) {
+                        continue;
+                    }
+                    // A single fertile cell has height 1
+                    curr[j] = 1;
+                    // Interior columns can expand into a pyramid of height >= 2
+                    if (j > 0 && j < n - 1) {
+                        int minNeighbor = Math.min(prev[j - 1], Math.min(prev[j], prev[j + 1]));
+                        curr[j] += minNeighbor;
+                    }
+                    // Add pyramids of size > 1 (heights 2..curr[j]) rooted at (i, j)
+                    answer += curr[j] - 1;
+                }
+                // Shift current row into prev for the next row in this pass
+                prev = curr;
+            }
+        }
+        return answer;
     }
 }
