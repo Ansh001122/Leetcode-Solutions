@@ -96,6 +96,7 @@ Because I solve problems across different categories dynamically, LeetHub V2 org
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1872-stone-game-viii](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1882-process-tasks-using-servers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1992-find-all-groups-of-farmland](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/2029-stone-game-ix) |
@@ -250,6 +251,7 @@ Because I solve problems across different categories dynamically, LeetHub V2 org
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -398,6 +400,7 @@ Because I solve problems across different categories dynamically, LeetHub V2 org
 | [0977-squares-of-a-sorted-array](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
