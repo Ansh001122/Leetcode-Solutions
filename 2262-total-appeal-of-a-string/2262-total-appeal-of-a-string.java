@@ -17,10 +17,6 @@ class Solution {
             result += leftStart * rightEnd;
             last[ch] = i;// update the current that it has been seen.
         }
-        return result;
-        
-
-        
-        
+        return result; 
     }
 }
