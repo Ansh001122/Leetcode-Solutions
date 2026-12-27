@@ -96,6 +96,7 @@ Because I solve problems across different categories dynamically, LeetHub V2 org
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1872-stone-game-viii](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1882-process-tasks-using-servers) |
+| [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1992-find-all-groups-of-farmland](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
