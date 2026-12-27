@@ -356,6 +356,7 @@ Because I solve problems across different categories dynamically, LeetHub V2 org
 | [0048-rotate-image](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
@@ -550,6 +551,7 @@ Because I solve problems across different categories dynamically, LeetHub V2 org
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -568,6 +570,7 @@ Because I solve problems across different categories dynamically, LeetHub V2 org
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/0258-add-digits) |
 | [1260-shift-2d-grid](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/1260-shift-2d-grid) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Ansh001122/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
