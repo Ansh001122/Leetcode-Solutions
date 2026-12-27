@@ -6,12 +6,23 @@ class Solution {
         if(num % 9 == 0){
             return 9;
         }
-        return num % 9;*/
+        return num % 9;
 
         //# Approach 2
         if(num == 0){
             return 0;
         }
-        return 1 + (num - 1) % 9;
+        return 1 + (num - 1) % 9;*/
+
+        //# Approach 3
+        while (num >= 10) {
+            int sum = 0;
+            while (num > 0) {
+                sum += num % 10; 
+                num /= 10;      
+            }
+            num = sum;
+        }
+        return num;
     }
 }
