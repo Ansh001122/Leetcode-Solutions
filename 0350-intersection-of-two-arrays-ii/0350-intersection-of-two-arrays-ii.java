@@ -11,6 +11,10 @@ class Solution {
                 map.put(num, map.get(num) - 1);
             }
         }
-        return list.stream().mapToInt(Integer::intValue).toArray();
+        int[] intersection = new int[list.size()];
+        for (int i = 0; i < list.size(); i++) {
+            intersection[i] = list.get(i);
+        }
+        return intersection; // this whole intersection equals to -> return list.stream().mapToInt(Integer::intValue).toArray();
     }
 }
